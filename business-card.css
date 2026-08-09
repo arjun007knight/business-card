@@ -1,0 +1,27 @@
+body{
+    margin: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar{
+    width: 150px;
+}
+
+.card{
+    margin: 0 auto;
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color:rgb(24, 19, 88);
+    background: #ddebf8;
+    border-bottom: 7px solid #d8cefe;
+}
+
+
+
+.border-blue{
+    border: 1px dotted blue;
+}
+
